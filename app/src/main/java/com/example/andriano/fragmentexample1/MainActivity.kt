@@ -1,8 +1,8 @@
-package com.dinkes.heri.fragmentexample1
+package com.example.andriano.fragmentexample1
 
 import androidx.appcompat.app.AppCompatActivity
 import android.os.Bundle
-import com.dinkes.heri.fragmentexample1.databinding.ActivityMainBinding
+import com.example.andriano.fragmentexample1.databinding.ActivityMainBinding
 
 class MainActivity : AppCompatActivity(), Coordinator {
 

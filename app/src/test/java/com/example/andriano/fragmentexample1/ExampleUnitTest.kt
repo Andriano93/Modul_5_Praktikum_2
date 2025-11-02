@@ -1,4 +1,4 @@
-package com.dinkes.heri.fragmentexample1
+package com.example.andriano.fragmentexample1
 
 import org.junit.Test
 

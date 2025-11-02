@@ -10,7 +10,7 @@
     <fragment
         android:id="@+id/fragment_book_title"
 
-        android:name="com.dinkes.heri.fragmentexample1.BookTitle"
+        android:name="com.example.andriano.fragmentexample1.BookTitle"
         android:layout_width="0px"
         android:layout_height="match_parent"
         android:layout_weight="1"
@@ -19,7 +19,7 @@
     <fragment
         android:id="@+id/fragment_book_description"
 
-        android:name="com.dinkes.heri.fragmentexample1.BookDescription"
+        android:name="com.example.andriano.fragmentexample1.BookDescription"
         android:layout_width="0px"
         android:layout_height="match_parent"
         android:layout_weight="1"
